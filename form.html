@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Suriya Infotech</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #0f2027, #2c5364);
+            color: white;
+        }
+
+        .container {
+            width: 60%;
+            margin: auto;
+            background: rgba(0,0,0,0.7);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+        }
+
+        h2, h3 {
+            text-align: center;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: orange;
+            border: none;
+            margin-top: 10px;
+        }
+
+        a {
+            color: yellow;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Suriya Infotech Service Entry</h2>
+
+<form method="POST" action="/add">
+
+<!-- BASIC DETAILS -->
+<input name="jobDate" placeholder="Job Date">
+<input name="jobNumber" placeholder="Job Number">
+<input name="phone" placeholder="Phone Number">
+<input name="customerName" placeholder="Customer Name">
+<textarea name="address" placeholder="Address"></textarea>
+
+<input name="productName" placeholder="Product Name">
+
+<!-- SYSTEM CONFIGURATION -->
+<h3>System Configuration</h3>
+
+<input name="processor" placeholder="Processor">
+<input name="motherboard" placeholder="Motherboard">
+<input name="ram" placeholder="RAM">
+<input name="hdd" placeholder="Hard Disk">
+<input name="snvs" placeholder="SNVS">
+
+<!-- SERVICE DETAILS -->
+<h3>Service Details</h3>
+
+<input name="callType" placeholder="On/Off Call">
+<input name="time" placeholder="Time In / Out">
+<input name="engineer" placeholder="Engineer Name">
+<input name="materials" placeholder="Materials Used">
+<input name="warranty" placeholder="Warranty">
+<input name="outdoor" placeholder="Outdoor Service">
+<input name="amount" placeholder="Amount">
+<input name="delivery" placeholder="Delivery Info">
+<textarea name="remark" placeholder="Remark"></textarea>
+
+<!-- ANTIVIRUS -->
+<h3>Antivirus Details</h3>
+
+<input name="antivirus" placeholder="Antivirus Name">
+<input name="install_date" placeholder="Installation Date">
+<input name="expiry_date" placeholder="Expiry Date">
+
+<!-- SUBMIT -->
+<button type="submit">Save</button>
+
+</form>
+
+<br>
+
+<center>
+<a href="/dashboard">Go to Dashboard</a> |
+<a href="/logout">Logout</a>
+</center>
+
+</div>
+
+</body>
+</html>
